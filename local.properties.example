@@ -1,0 +1,8 @@
+# Android SDK location
+# Set this to your Android SDK path
+# Examples:
+# Linux: sdk.dir=/home/user/Android/Sdk
+# macOS: sdk.dir=/Users/user/Library/Android/sdk
+# Windows: sdk.dir=C\:\\Users\\user\\AppData\\Local\\Android\\Sdk
+
+sdk.dir=/home/qhast/Android/Sdk

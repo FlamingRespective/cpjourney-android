@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="primary_dark_blue">#0A0A2E</color>
+    <color name="primary_medium_blue">#1A1A4E</color>
+    <color name="primary_light_blue">#2A2A6E</color>
+
+    <!-- Accent colors -->
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_cyan_transparent">#3300D4FF</color>
+    <color name="accent_green">#00FF88</color>
+    <color name="accent_orange">#FFCC00</color>
+    <color name="accent_red">#FF4444</color>
+
+    <!-- Background colors -->
+    <color name="background_dark">#0A0A2E</color>
+    <color name="background_surface">#1A1A3E</color>
+    <color name="background_card">#2A2A5E</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#E0E0FF</color>
+    <color name="text_secondary">#A0A0D0</color>
+    <color name="text_on_accent">#0A0A2E</color>
+
+    <!-- Control colors -->
+    <color name="controls_bg">#0A0A2E</color>
+    <color name="joystick_base">#1A1A4E</color>
+    <color name="joystick_knob">#00D4FF</color>
+    <color name="button_bg">#1A1A4E</color>
+    <color name="button_pressed">#00D4FF</color>
+    <color name="button_text">#E0E0FF</color>
+
+    <!-- Status colors -->
+    <color name="status_connected">#00FF88</color>
+    <color name="status_disconnected">#FF4444</color>
+    <color name="status_connecting">#FFCC00</color>
+
+    <!-- Standard colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

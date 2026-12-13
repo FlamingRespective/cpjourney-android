@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/primary_dark_blue" />
+    <foreground>
+        <layer-list>
+            <item
+                android:width="80dp"
+                android:height="80dp"
+                android:gravity="center">
+                <vector
+                    android:width="80dp"
+                    android:height="80dp"
+                    android:viewportWidth="120"
+                    android:viewportHeight="120">
+                    <!-- Penguin body -->
+                    <path
+                        android:fillColor="#00D4FF"
+                        android:pathData="M60,10 C45,10 35,20 35,35 C35,45 45,55 60,55 C75,55 85,45 85,35 C85,20 75,10 60,10 Z" />
+                    <!-- White belly -->
+                    <path
+                        android:fillColor="#FFFFFF"
+                        android:pathData="M60,20 C50,20 42,28 42,38 C42,45 50,53 60,53 C70,53 78,45 78,38 C78,28 70,20 60,20 Z" />
+                    <!-- Eyes as small circles using path -->
+                    <path
+                        android:fillColor="#0A0A2E"
+                        android:pathData="M52,25 A5,5 0 1,1 52,35 A5,5 0 1,1 52,25 Z" />
+                    <path
+                        android:fillColor="#0A0A2E"
+                        android:pathData="M68,25 A5,5 0 1,1 68,35 A5,5 0 1,1 68,25 Z" />
+                    <!-- Beak -->
+                    <path
+                        android:fillColor="#FFCC00"
+                        android:pathData="M60,42 L55,52 L65,52 Z" />
+                </vector>
+            </item>
+        </layer-list>
+    </foreground>
+</adaptive-icon>

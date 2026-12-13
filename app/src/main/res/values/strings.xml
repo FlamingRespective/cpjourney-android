@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Club Penguin Journey</string>
+    <string name="game_title">Club Penguin Journey</string>
+    <string name="loading_game">Loading Club Penguin Journey…</string>
+    <string name="connection_error">Connection Error</string>
+    <string name="error_message">Failed to load the game. Please check your internet connection and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="open_in_browser">Open in Browser</string>
+    <string name="exit_confirm_title">Exit Game?</string>
+    <string name="exit_confirm_message">Are you sure you want to exit Club Penguin Journey?</string>
+    <string name="exit">Exit</string>
+    <string name="stay">Stay</string>
+    <string name="url_copied">URL copied to clipboard</string>
+    <string name="menu_reload">Reload Game</string>
+    <string name="menu_fullscreen">Toggle Fullscreen</string>
+    <string name="menu_copy_url">Copy URL</string>
+    <string name="menu_open_browser">Open in Browser</string>
+    <string name="menu_settings">Settings</string>
+    <string name="notification_game_running">Game running - tap to return</string>
+    <string name="notification_channel_name">Club Penguin Journey Game</string>
+    <string name="notification_channel_desc">Keeps the game running in background</string>
+</resources>

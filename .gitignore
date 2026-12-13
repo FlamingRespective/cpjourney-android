@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+*.local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.ap_
+*.aab
+*.aar
+
+# Test outputs
+*/build/outputs/
+*/build/reports/
+*/build/test-results/
+
+# Cache
+.caches/
+*.log
+
+# Signing
+*.keystore
+*.jks
+signing.properties
+
+# Profiling
+*.hprofgradle-*-bin.zip
+gradle-*-bin.zip

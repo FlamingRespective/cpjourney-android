@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <exclude domain="sharedpref" path="webview_data.xml" />
+    <exclude domain="file" path="webview" />
+    <exclude domain="database" path="webview.db" />
+</full-backup-content>
